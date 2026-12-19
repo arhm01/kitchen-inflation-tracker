@@ -1,14 +1,14 @@
 # Validation report
 
-_Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitchen_inflation/validate.py`; cleaning rules in `clean.py`; both are explained in `docs/methods.md`._
+_Generated 2026-12-19 11:37 UTC by the pipeline. Checks are defined in `src/kitchen_inflation/validate.py`; cleaning rules in `clean.py`; both are explained in `docs/methods.md`._
 
 ## Coverage
 
-- Weeks with city prices: **168** (2023-02-16 to 2026-12-10)
-- Weeks with quintile data: **167**
-- Price rows: **145,656**; NULL (reported as 0.00): 594
-- Parse method: mcid: 145,656
-- Source files discovered: 501, selected: 400
+- Weeks with city prices: **169** (2023-02-16 to 2026-12-17)
+- Weeks with quintile data: **168**
+- Price rows: **146,523**; NULL (reported as 0.00): 597
+- Parse method: mcid: 146,523
+- Source files discovered: 505, selected: 403
 
 ## Issues by check
 
@@ -20,7 +20,7 @@ _Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitc
 | V6_big_jump | 0 | 0 | 2 |
 | V6_possible_unit_change | 0 | 2 | 0 |
 | V7_missing_weeks | 0 | 8 | 0 |
-| V9_pdf_vs_xlsx | 0 | 0 | 65 |
+| V9_pdf_vs_xlsx | 0 | 0 | 66 |
 | filename_date_mismatch | 0 | 0 | 1 |
 | summary_link | 0 | 0 | 1 |
 | zero_as_missing | 0 | 0 | 1 |
@@ -29,7 +29,7 @@ _Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitc
 
 ### V10_decomposition (1)
 
-- **info** `all weeks`: 100% of week-baskets close within 0.15pp; median |gap| 0.002pp
+- **info** `all weeks`: 100% of week-baskets close within 0.15pp; median |gap| 0.003pp
 
 ### V11_index_revision (1)
 
@@ -64,7 +64,7 @@ _Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitc
 - **warn** `2026-05-21 -> 2026-06-04`: 1 week(s) with no annex found
 - **warn** `2026-06-18 -> 2026-07-02`: 1 week(s) with no annex found
 
-### V9_pdf_vs_xlsx (65)
+### V9_pdf_vs_xlsx (66)
 
 - **info** `2025-04-30`: 0 of 2601 cells differ, 0 unmatched keys
 - **info** `2025-05-15`: 0 of 2601 cells differ, 0 unmatched keys
@@ -106,7 +106,7 @@ _Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitc
 - **info** `2026-05-21`: 0 of 2601 cells differ, 0 unmatched keys
 - **info** `2026-06-04`: 0 of 2601 cells differ, 0 unmatched keys
 - **info** `2026-06-11`: 0 of 2601 cells differ, 0 unmatched keys
-- ... 25 more in `data/clean/issues.csv`
+- ... 26 more in `data/clean/issues.csv`
 
 ### filename_date_mismatch (1)
 
@@ -114,8 +114,8 @@ _Generated 2026-12-15 00:25 UTC by the pipeline. Checks are defined in `src/kitc
 
 ### summary_link (1)
 
-- **info** `summary_items`: 8458 rows linked by price, 59 by name (C4)
+- **info** `summary_items`: 8509 rows linked by price, 59 by name (C4)
 
 ### zero_as_missing (1)
 
-- **info** `prices`: 594 city-item-weeks reported as 0.00 -> NULL (C1)
+- **info** `prices`: 597 city-item-weeks reported as 0.00 -> NULL (C1)
