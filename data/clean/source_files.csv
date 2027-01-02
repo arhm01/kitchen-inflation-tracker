@@ -508,3 +508,7 @@ Annex_24.12.2026.xlsx,annex,xlsx,2026-12-25,2026-12-24,dd.mm.yyyy,2026-12-24,par
 Annex_24.12.2026.pdf,annex,pdf,2026-12-25,2026-12-24,dd.mm.yyyy,2026-12-24,parsed,True,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/Annex_24.12.2026.pdf
 3.-SPI-Report-24.12.2026.xlsx,report_xlsx,xlsx,2026-12-25,2026-12-24,dd.mm.yyyy,,skipped,False,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/3.-SPI-Report-24.12.2026.xlsx
 Executive-Summary-SPI-Report_24.12.2026.pdf,summary,pdf,2026-12-25,2026-12-24,dd.mm.yyyy,2026-12-24,parsed,True,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/Executive-Summary-SPI-Report_24.12.2026.pdf
+Annex_31.12.2026.xlsx,annex,xlsx,2027-01-01,2026-12-31,dd.mm.yyyy,2026-12-31,parsed,True,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/Annex_31.12.2026.xlsx
+Annex_31.12.2026.pdf,annex,pdf,2027-01-01,2026-12-31,dd.mm.yyyy,2026-12-31,parsed,True,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/Annex_31.12.2026.pdf
+3.-SPI-Report-31.12.2026.xlsx,report_xlsx,xlsx,2027-01-01,2026-12-31,dd.mm.yyyy,,skipped,False,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/3.-SPI-Report-31.12.2026.xlsx
+SPI-Executive-Summary-SPI-Report_31.12.2026.pdf,summary,pdf,2027-01-01,2026-12-31,dd.mm.yyyy,2026-12-31,parsed,True,post,https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Executive-Summary-SPI-Report_31.12.2026.pdf
